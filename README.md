@@ -13,6 +13,8 @@
 [![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1-85ea2d?logo=openapiinitiative&logoColor=white)](./openapi.yaml)
 [![security: ed25519](https://img.shields.io/badge/signing-Ed25519-181717)](./SECURITY.md)
 [![anchored: Bitcoin](https://img.shields.io/badge/anchor-Bitcoin%20%2B%20OpenTimestamps-f7931a?logo=bitcoin&logoColor=white)](https://opentimestamps.org)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-smq9sn5jck-coder-causallayer-mcp-7eb5096e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-smq9sn5jck-coder-causallayer-mcp-7eb5096e)
+
 
 <p align="center">
   <img src="./demo.svg" alt="FaultKey CausalLayer MCP — terminal demo showing liability attribution" width="820" />
